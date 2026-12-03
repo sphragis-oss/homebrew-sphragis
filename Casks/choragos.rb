@@ -6,25 +6,25 @@ cask "choragos" do
     end
   end
 
-  version "0.22.0"
+  version "0.23.0"
 
   on_macos do
     on_arm do
-      sha256 "f7d1c338a6ca479cd0ac6d2c0cdad39130386ce1b8518dfe0d1be9609aba95ed"
+      sha256 "8b35b6207959278891a13add3304639ec1663251ccb420ffe8f6c13f8febce34"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "89755325aacbd3fcda6d249c1581c8563d6b13b4bc10c3fabe9a62be02dc511a"
+      sha256 "49ae9290464582a938ea54263e5ff21f6b23c59b8e3ac76d499fb939eeb72ecc"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "fea83213909ffdfb4b4d14f298cbf467cc30dcc8dabacd1d8ffdcfac725b1af1"
+      sha256 "443216dbd785f63632aa267d7c4d0ac690259f996110a7b3ea50a75210637658"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "163a530f830aaac0483d7802fbff34be782d917ca6673ece895f87201da7fa9e"
+      sha256 "58305fc90e6b617d45c3dc7c49cf52c8f4eda6ee762295f1b5f33d7effc36743"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_linux_amd64.tar.gz"
     end
   end
@@ -56,8 +56,8 @@ cask "choragos" do
   manpage "manpages/choragos-work-done.1"
   manpage "manpages/choragos.1"
   bash_completion "completions/choragos.bash"
-  fish_completion "completions/choragos.fish"
   zsh_completion "completions/_choragos"
+  fish_completion "completions/choragos.fish"
 
-  # No zap stanza required
+  zap :not_required
 end
