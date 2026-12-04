@@ -6,25 +6,25 @@ cask "choragos" do
     end
   end
 
-  version "0.24.4"
+  version "0.24.5"
 
   on_macos do
     on_arm do
-      sha256 "8397209b66d9d319d834f297db6ce837c3da3153d1aca11dace88bfe64d0ac4f"
+      sha256 "e8e63aed2e258b562c4c9a9449f3be08280d07eb167a4e65572dc32b3bdf6186"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "a1b50e0b65bcc36b41c8e749713ee8f308f52a2d0ce48ce0cc2114cf93bb5670"
+      sha256 "15ec47108e47989583c8b493c7df76adf9e92ad6b88a9731fb44dbc7b71988b9"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_darwin_amd64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "68382d83d11646ca70b4cd24f001683128ba5f580e8ab9a7839985137191b7e0"
+      sha256 "81dd62cb2fd9b851f5c08d04edd441f3222e69868ebfc15a3148a2346c9b890d"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "4849d6298d553eced8d22ee0e622965484fb431d24f918b8f86129e6a3ae3cf9"
+      sha256 "35c2be09729b98be7980de4e944ae3015e3b879ded1a912d57ab1d271886b449"
       url "https://github.com/sphragis-oss/choragos/releases/download/v#{version}/choragos_linux_amd64.tar.gz"
     end
   end
